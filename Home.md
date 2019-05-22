@@ -1,0 +1,551 @@
+Welcome to the M-xico-maravilloso wiki!
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>M&EacuteXICO Y SU DIVERSIDAD</title>
+<!--
+
+Template 2086 Multi Color
+
+http://www.tooplate.com/view/2086-multi-color
+
+-->
+    <!-- load stylesheets -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,400">  
+    <!-- Google web font "Open Sans" -->
+    <link rel="stylesheet" href="font-awesome-4.5.0/css/font-awesome.min.css">                
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">                                      
+    <!-- Bootstrap style -->
+    <link rel="stylesheet" href="css/hero-slider-style.css">                              
+    <!-- Hero slider style (https://codyhouse.co/gem/hero-slider/) -->
+    <link rel="stylesheet" href="css/magnific-popup.css">                                 
+    <!-- Magnific popup style (http://dimsemenov.com/plugins/magnific-popup/) -->
+    <link rel="stylesheet" href="css/tooplate-style.css">                                   
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+        <!--[if lt IE 9]>
+          <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+          <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+          <![endif]-->
+</head>
+
+    <body>
+        
+        <!-- Content -->
+        <div class="cd-hero">
+
+            <!-- Navigation -->        
+            <div class="cd-slider-nav">
+                <nav class="navbar">
+                    <div class="tm-navbar-bg">
+                        
+                        <a class="navbar-brand text-uppercase" href="#"><i class="fa fa-gears tm-brand-icon"></i>M&EacuteXICO Y SU DIVERSIDAD </a>
+
+                        <button class="navbar-toggler hidden-lg-up" type="button" data-toggle="collapse" data-target="#tmNavbar">
+                            &#9776;
+                        </button>
+                        <div class="collapse navbar-toggleable-md text-xs-center text-uppercase tm-navbar" id="tmNavbar">
+                            <ul class="nav navbar-nav">
+                                <li class="nav-item active selected">
+                                    <a class="nav-link" href="#0" data-no="1">HISTORIA<span class="sr-only">(current)</span></a>
+                                </li>                                
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#0" data-no="2">CONSTUMBRES Y TRADICIONES</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#0" data-no="3">ECOSISTEMA</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#0" data-no="4">LUGARES TURISTICOS</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#0" data-no="5">LOCALIZACI&OacuteN</a>
+                                </li>
+                            </ul>
+                        </div>                        
+                    </div>
+
+                </nav>
+            </div> 
+
+            <ul class="cd-hero-slider">
+
+                <!-- Page 1 Gallery One -->
+                <li class="selected">                    
+                    <div class="cd-full-width">
+                        <div class="container-fluid js-tm-page-content" data-page-no="1" data-page-type="gallery">
+                            <div class="tm-img-gallery-container">
+                                <div class="tm-img-gallery gallery-one">
+                                <!-- Gallery One pop up connected with JS code below -->                                    
+                                    <div class="tm-img-gallery-info-container">                                    
+                                        <h2 class="tm-text-title tm-gallery-title tm-white"><span class="tm-white">&#161M&EacuteXICO MARAVILLOSO!</span></h2>
+                                        <p class="tm-text">El nombre de M&eacutexico tiene una trayectoria previa al surgimiento de la naci&oacuten en el siglo XIX. 
+Su origen es prehisp&aacutenico, limitado al de las ciudades lacustres de M&eacutexico Tenochtitl&aacuten y M&eacutexico Tlatelolco.
+ La etimolog&iacutea parece hacer referencia al asentamiento en medio de un lago: "Mexi" es la luna o el centro del maguey, "co" significa "en donde est&aacute".
+ Tras la conquista espa&ntildeola del siglo XVI, la ciudad que sirvi&oacute de cabeza al reino de Nueva Espa&ntildea fue llamada M&eacutexico, por lo que se pod&iacutea usar ese nombre para todos los dominios que se gobernaban desde esa capital. Muy pronto se pueden hallar referencias al Seno Mexicano (el Golfo de M&eacutexico) y en 1590 el Orbis terrarum de Petrus Plancius se&ntildealaba a toda la parte norte del Nuevo Mundo como "America Mexicana".
+                                        </p>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-01-tn.gif" width=”320” height=”320”/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>LA INDEPENDENCIA </span></h2>
+                                                <p class="tm-figure-description">Se le llama la independencia de M&eacutexico a la guerra de independencia que empieza 16 de septiembre de 1810.</p>
+                                                <a href="img/tm-img-01.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-02-tn.gif"width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>EL PORFIRIATO</span></h2>
+                                                <p class="tm-figure-description">En 1876 hasta mayo de 1911 tuvo M&eacutexico un solo jefe pol&iacutetico, el general Porfirio D&iacuteaz. Pero durante cuatro a&ntildeos de este largo per&iacuteodo hubo otro general en la presidencia de la Rep&uacuteblica, Manuel Gonz&aacuteles, pero en realidad, la jefatura pol&iacutetica del país fue conservada por D&iacuteaz .</p>
+                                                <a href="img/tm-img-02.jpg">View more</a>
+                                            </figcaption>
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-03-tn.jpg"width=”320” height=”320”/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>LA REVOLUCI&OacuteN</span></h2>
+                                                <p class="tm-figure-description">La Revoluci&oacuten mexicana fue un conflicto armado que se inici&oacute en M&eacutexico el 20 de noviembre de 1910. Los antecedentes del conflicto se remontan a la situaci&oacuten de M&eacutexico bajo la dictadura conocida como el porfiriato.</p>
+                                                <a href="img/tm-img-03.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-04-tn.jpg"width=”320” height=”320”/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>CIVILIZACIONES </span></h2>
+                                                <p class="tm-figure-description">Los Olmecas constituyen el mayor y m&aacutes antiguo enigma de Mesoam&eacuterica. Es uno de los hallazgos m&aacutes extra&ntildeos de la Historia. Cabezas gigantes talladas hace 3.000 a&ntildeos. </p>
+                                                <a href="img/tm-img-04.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>  
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-05-tn.jpg"width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>&AacuteREAS PROTEGIDAS</span></h2>
+                                                <p class="tm-figure-description">Parque Nacional Desierto de los Leones y la Reserva de la Biosfera de la Mariposa Monarca.
+
+</p>
+                                                <a href="img/tm-img-05.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-06-tn.jpg" width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>ARQUITECTURA ESPA&NtildeOLA</span></h2>
+                                                <p class="tm-figure-description">Por la relevancia art&iacutestica de muchas de las estructuras arquitect&oacutenicas de M&eacutexico, incluyendo partes enteras de ciudades prehisp&aacutenicas y coloniales</p>
+                                                <a href="img/tm-img-06.jpg">View more</a>
+                                            </figcaption>
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-07-tn.jpg" width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>PERSONAJES HISTORICOS</span></h2>
+                                                <p class="tm-figure-description">Hidalgo,Ayende,Morelos,Zapata,Porfirio D&iacutez,Benito Juar&eacute,los ni&ntilde heroes </p>
+                                                <a href="img/tm-img-07.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-08-tn.jpg" width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>ARQUITECTURA</span></h2>
+                                                <p class="tm-figure-description">Por la relevancia art&iacutestica de muchas de las estructuras arquitect&oacutenicas de M&eacutexico, incluyendo partes enteras de ciudades prehisp&aacutenicas y coloniales</p>
+                                                <a href="img/tm-img-08.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>   
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-09-tn.jpg" width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"> <span>ARTE</span></h2>
+                                                <p class="tm-figure-description">El arte mexicano consta de una variedad de artes visuales que se han desarrollado en el área geogr&aacutefica </p>
+                                                <a href="img/tm-img-09.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-10-tn.jpg" width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>ANIMALES EN PELIGRO DE EXTINCI&OacuteN</span></h2>
+                                                <p class="tm-figure-description">Ajolote,Coyotes,Mariposa monarca,Guacamya,Chapulin,Mapache,Tecolote</p>
+                                                <a href="img/tm-img-10.jpg">View more</a>
+                                            </figcaption>
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-11-tn.jpg" width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"> <span>BAILES TIP&IacuteCOS</span></h2>
+                                                <p class="tm-figure-description">Flor de pi&ntildea,la bamba,Danza del venado,Jarana,Jarabe tapatio</p>
+                                                <a href="img/tm-img-11.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-12-tn.jpg" width=”320” height=”320”/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"> <span>BAILES HISTOR&IacuteCOS </span></h2>
+                                                <p class="tm-figure-description">Dentro de la cultura de M&eacutexico encontramos fascinantes bailes que cuentan con años de historia. </p>
+                                                <a href="img/tm-img-12.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-13-tn.jpg" width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>GANADERIA</span></h2>
+                                                <p class="tm-figure-description">Actividades pecuarias se realizan en una amplia gama de sistemas productivos, que van desde los altamente tecnificados e integrados, hasta las de econom&iacuteas de tipo tradicional.</p>
+                                                <a href="img/tm-img-13.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-14-tn.jpg" width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title">AGRICULTURA<span></span></h2>
+                                                <p class="tm-figure-description">M&eacutexico es una de las cunas de la agricultura mesoamericana donde se domesticaron plantas como el ma&iacutez, los frijoles, los chiles, los tomates, las calabazas, los aguacates, el cacao, varias clases de especies y muchas m&aacutes plantas. </p>
+                                                <a href="img/tm-img-14.jpg">View more</a>
+                                            </figcaption>
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-15-tn.jpg" width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>PLAYAS</span></h2>
+                                                <p class="tm-figure-description">Bah&iacuteas Organo y Maguey, Oaxaca,Playa Para&iacuteso, Cozumel, Quintana Roo,Islas Revillagigedo, Colima</p>
+                                                <a href="img/tm-img-15.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-16-tn.jpg" width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>PERSONAJES HISTOR&IacuteCOS</span></h2>
+                                                <p class="tm-figure-description">Hidalgo,Ayende,Morelos,Zapata,Porfirio D&iacutez,Benito Juar&eacute,los ni&ntilde heroes </p>
+                                                <a href="img/tm-img-16.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>                                                                       
+                                </div>                                 
+                            </div>
+                        </div>                                                    
+                    </div>                    
+                </li>
+
+                <!-- Page 2 Gallery Two -->
+                <li>                    
+                    <div class="cd-full-width">
+                        <div class="container-fluid js-tm-page-content" data-page-no="2" data-page-type="gallery">
+                            <div class="tm-img-gallery-container">
+                                <div class="tm-img-gallery gallery-two">
+                                <!-- Gallery Two pop up connected with JS code below -->
+                                    
+                                    <div class="tm-img-gallery-info-container">                                    
+                                        <h2 class="tm-text-title tm-gallery-title"><span class="tm-white">&#161LAS CONSTUMBRES Y TRADICIDIONES QUE HACEN HA M&EacuteXICO!</span></h2>
+                                        <p class="tm-text"><span class="tm-white">Las tradiciones y constumbres mexicanas han evolucionado a trav&eacutes del tiempo,sin embargo m&eacutexico aun conserva algunos elementos de las culturas abor&iacutegenes las cuales de sencuentran :,EL DIA DE MUERTOS ,LA CATRINA,DIA DE LA REVOLUCI&OacuteN,DIA DE LA VIRGEN DE GUADALUPE,LAS POSADAS ,NOCHE BUENA Y NAVIDAD,DIA DE LOS SANTOS INOCENTES.</span>
+                                        </p>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-12-tn.jpg"width=”320” height=”320”/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>BAILES PREHISPANICOS </span></h2>
+                                                <p class="tm-figure-description">Flor de pi&ntildea,la bamba,Danza del venado,Jarana,Jarabe tapatio</p>
+                                                <a href="img/tm-img-12.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-11-tn.jpg" a width="853"height=”853"/>
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"> <span>BAILES TIP&IacuteCOS </span></h2>
+                                                <p class="tm-figure-description">M&eacutexico a impresionado con la variedad de bailes que se encuentran en cada una de las regiones del pa&iacute</p>
+                                                <a href="img/tm-img-11.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-10-tn.jpg" width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>ANIMALES EN PELIGRO DE EXITINCI&OacuteN</span></h2>
+                                                <p class="tm-figure-description">Censocle,Cacomixcle,ocelote,guajolote,xoloizcuitle,zopilote</p>
+                                                <a href="img/tm-img-10.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-09-tn.jpg"  width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>ARTE</span></h2>
+                                                <p class="tm-figure-description">Los artistas mexicanos Diego Rivera, David Alfaro Siqueiros y Jos&eacute Clemente Orozco conforman la tr&iacuteada de los m&aacuteximos representantes del muralismo mexicano, escuela pict&oacuterica que floreci&oacute a partir de los a&ntildeos veinte del pasado siglo.</p>
+                                                <a href="img/tm-img-09.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-08-tn.jpg" width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>ARQUITECTURA ESPA&NtildeOLA</span></h2>
+                                                <p class="tm-figure-description">Suspendisse id placerat risus. Mauris quis luctus risus.</p>
+                                                <a href="img/tm-img-08.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-07-tn.jpg" width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>PERSONAJES HISTOR&IacuteCOS </span></h2>
+                                                <p class="tm-figure-description">Santana,Sor juana,Josefea Ort&iacutez,Miguel Hidalgo</p>
+                                                <a href="img/tm-img-07.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>  
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-06-tn.jpg"width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>ARQUITECTURA COLONIAL </span></h2>
+                                                <p class="tm-figure-description">Maecenas purus sem, lobortis id odio in sapien.</p>
+                                                <a href="img/tm-img-06.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>  
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-05-tn.jpg"width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"> <span>ARQUITECTURA ANTIGUA </span></h2>
+                                                <p class="tm-figure-description">Por la relevancia art&iacutestica de muchas de las estructuras arquitect&oacutenicas de M&eacutexico, incluyendo partes enteras de ciudades prehisp&aacutenicas y coloniales</p>
+                                                <a href="img/tm-img-05.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>  
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-04-tn.jpg" width=”320” height=”320”/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"> <span>CIVILIZACIONES CULTURALES </span></h2>
+                                                <p class="tm-figure-description">Mayas,Zapotecas,Toltecas,Olmecas</p>
+                                                <a href="img/tm-img-04.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>  
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-03-tn.jpg" "width=”320” height=”320”/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>LA REVOLUCI&OacuteN</span></h2>
+                                                <p class="tm-figure-description">La Revoluci&oacuten mexicana fue un conflicto armado que se inici&oacute en M&eacutexico el 20 de noviembre de 1910. Los antecedentes del conflicto se remontan a la situaci&oacuten de M&eacutexico bajo la dictadura conocida como el porfiriato.</p>
+                                                <a href="img/tm-img-03.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>  
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-02-tn.gif"width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>EL PORFIRIATO</span></h2>
+                                                <p class="tm-figure-description">En 1876 hasta mayo de 1911 tuvo M&eacutexico un solo jefe pol&iacutetico, el general Porfirio D&iacuteaz. Pero durante cuatro a&ntildeos de este largo per&iacuteodo hubo otro general en la presidencia de la Rep&uacuteblica, Manuel Gonz&aacuteles, pero en realidad, la jefatura pol&iacutetica del país fue conservada por D&iacuteaz .</p>
+                                                <a href="img/tm-img-02.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>  
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-01-tn.gif" width=”320” height=”320”/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>LA INDEPENDIENCIA</span></h2>
+                                                <p class="tm-figure-description">Maecenas purus sem, lobortis id odio in sapien.</p>
+                                                <a href="img/tm-img-01.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>  
+                                </div>                                 
+                            </div>
+                        </div>                      
+                    </div>
+                </li>
+
+                <!-- Page 3 Gallery Three -->
+                <li>
+                    <div class="cd-full-width">
+                        <div class="container-fluid js-tm-page-content" data-page-no="3" data-page-type="gallery">                        
+                            <div class="tm-img-gallery-container">
+                                <div class="tm-img-gallery gallery-three">
+                                <!-- Gallery Two pop up connected with JS code below -->
+                                    
+                                    <div class="tm-img-gallery-info-container">                                    
+                                        <h2 class="tm-text-title tm-gallery-title"><span class="tm-white">&#161LOS MEJORES ANIMALES DE M&EacuteXICO !</span></h2>
+                                        <p class="tm-text"><span class="tm-white">De acuerdo al Cecadesu, en M&eacutexico contamos con los siguientes tipos de ecosistemas:selva alta perennifolia o bosque tropical perennifolio;selva mediana o bosque tropical subcaducifolio,selva baja o bosque tropical caducifolio;el bosque espinoso,el matorral xer&oacutefilo,el pastizal;la sabana,la pradera de alta monta&ntildea,el bosque de encino,el bosque de con&iacuteferas,el bosque mes&oacutefilo de monta&ntildea o bosque de niebla,los humedales.Entre los animales se encuentran:Ajolote,Guacamaya,jaguar,vaquita marina,leopardo,serpientes,canarios,mariposas monarca etc.</span>
+                                        </p>                                     
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-01-tn.gif" width=”320” height=”320”/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>LA INDEPENDENCIA </span></h2>
+                                                <p class="tm-figure-description">Se le llama la independencia de M&eacutexico a la guerra de independencia que empieza 16 de septiembre de 1810.</p>
+                                                <a href="img/tm-img-01.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-06-tn.jpg"width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"> <span>ARQUITECTURA</span></h2>
+                                                <p class="tm-figure-description">Por la relevancia art&iacutestica de muchas de las estructuras arquitect&oacutenicas de M&eacutexico, incluyendo partes enteras de ciudades prehisp&aacutenicas y coloniales</p>
+                                                <a href="img/tm-img-06.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-13-tn.jpg" width="853"height=”853"/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"> <span>ECOSISTEMAS</span></h2>
+                                                <p class="tm-figure-description">Debido a su ubicaci&oacuten geogr&aacutefica y a su diverso relieve, M&eacutexico tiene una gran diversidad de ecosistemas, que van desde lo m&aacutes alto de las monta&ntildeas hasta los mares profundos, pasando por desiertos y arrecifes de coral, bosques nublados y lagunas costeras.</p>
+                                                <a href="img/tm-img-13.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-12-tn.jpg"width=”320” height=”320”/> 
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"> <span>BAILES TRADICIONALES</span></h2>
+                                                <p class="tm-figure-description">M&eacutexico a impresionado con la variedad de bailes que se encuentran en cada una de las regiones del pa&iacute</p>
+                                                <a href="img/tm-img-12.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-05-tn.jpg" alt="Image" class="img-fluid tm-img">
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"> <span>CULTURAS PEHISPANICAS</span></h2>
+                                                <p class="tm-figure-description">Las civilizaciones que se presentaron en M&eacutexico fueron muy variadas,gracias a ellas se pudo obtener mayor diversidad de arquitectura y artes antiguas.</p>
+                                                <a href="img/tm-img-05.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-09-tn.jpg" alt="Image" class="img-fluid tm-img">
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"><span>"PERSONAJES HISTORICOS" </span></h2>
+                                                <p class="tm-figure-description">Las grandes batallas  que pasaron todos estos personajes fue impresionante,aunque en la ep&oacuteca  actual se presenten varias conflictos econ&oacutemicos  </p>
+                                                <a href="img/tm-img-09.jpg">View more</a> 
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-11-tn.jpg" alt="Image" class="img-fluid tm-img">
+                                            <figcaption>
+                                                <h2 class="tm-figure-title"> <span>TRADICIONES </span></h2>
+                                                <p class="tm-figure-description">Algunas de las tradiciones m&aacutes frecuentes son:El dia de muertos,Los santos inocentes,navidad y a&ntileo nuevo,semana santa,etc.</p>
+                                                <a href="img/tm-img-11.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>
+                                    <div class="grid-item">
+                                        <figure class="effect-bubba">
+                                            <img src="img/tm-img-14-tn.jpg" alt="Image" class="img-fluid tm-img">
+                                            <figcaption>
+                                                <h2 class="tm-figure-title">Picture <span>ALIMENTACI&OacuteN</span></h2>
+                                                <p class="tm-figure-description">Los mexicanos acostumbran comer los platillos siguientes:tortillas de ma&iacutez, pozole,mole poblano,chiles enogada,frijoles,lentejas,salsa picante etc.</p>
+                                                <a href="img/tm-img-14.jpg">View more</a>
+                                            </figcaption>           
+                                        </figure>
+                                    </div>                                                                                                 
+                                </div>                                 
+                            </div> <!-- .tm-img-gallery-container -->
+                        </div>         
+                    </div>  
+                </li>
+
+                <!-- Page 4 About -->
+                <li>
+                    <div class="cd-full-width">
+                        <div class="container-fluid js-tm-page-content tm-page-width tm-pad-b" data-page-no="4">
+                            <div class="row tm-white-box-margin-b">
+                                <div class="col-xs-12">
+                                    <div class="tm-flex">
+                                        <div class="tm-bg-white-translucent text-xs-left tm-textbox tm-textbox-padding">
+                                            <h2 class="tm-text-title"> Bacalar en Quitana Roo</h2>
+                                            <p class="tm-text">La tambi&eacuten llamada Laguna de los Siete Colores es impactante por su belleza, sus r&aacutepidos, sus estromatolitos y muy especialmente por sus embrujadores cenotes.
+
+La laguna es tambi&eacuten sitio de moda para la moton&aacuteutica y otros divertimientos acu&aacuteticos. Fuera del agua, la localidad de Bacalar cuenta con otros sitios de inter&eacutes tur&iacutestico, como el Fuerte de San Felipe Neri y el Museo de la Guerra de Castas.</p>
+                                    <video width="320" height="240" controls>
+
+ <source src="video/Bacalar desde el aire 4K.mp4" type="video/mp4">
+
+  	Tu navegador no soporta HTML5 video.
+
+</video>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="row tm-white-box-margin-b">
+                                <div class="col-xs-12">
+                                    <div class="tm-flex">
+                                        <div class="tm-bg-white-translucent text-xs-left tm-textbox tm-2-col-textbox-2 tm-textbox-padding">
+                                            <h2 class="tm-text-title">Cascadas de Hierve el Agua, Oaxaca</h2>
+                                            <p class="tm-text">Las cataratas p&eacutetreas se formaron a lo largo de los milenios, mediante el goteo del agua saturada de carbonatos, de la misma manera que se erigen las estalactitas y estalagmitas en las cavernas. El fascinante lugar est&aacute la poblaci&oacuten oaxaque&ntildea de San Isidro Roagu&iacutea y es tambi&eacuten una plaza arqueol&oacutegica de inter&eacutes, por un sistema zapoteca de irrigaci&oacuten y terrazas.</p>
+ <video width="320" height="240" controls>
+
+ <source src="video/Hierve el Agua Oaxaca.mp4" type="video/mp4">
+
+  	Tu navegador no soporta HTML5 video.
+
+</video>
+                                        </div>
+                                        <div class="tm-bg-white-translucent text-xs-left tm-textbox tm-2-col-textbox-2 tm-textbox-padding">
+                                            <h2 class="tm-text-title">Pozas de Xilitla en San Luis Potos&iacute</h2>
+                                            <p class="tm-text">El conglomerado arquitect&oacutenico y escult&oacuterico se encuentra en un hermoso predio de m&aacutes de 300 mil metros cuadrados y las piezas art&iacutesticas est&aacuten admirablemente integradas a cascadas, pozas, jardines y otros componentes del entorno natural. </p>     
+                                       
+ <video width="320" height="240" controls>
+
+ <source src="video/Las Pozas de Xilitla - Jardin Surrealista de Edward James.mp4" type="video/mp4">
+
+  	Tu navegador no soporta HTML5 video.
+
+</video>
+ </div>
+                                    </div>
